@@ -2,7 +2,8 @@
 
 Estou me formando em engenharia da computação pelo IFCE campus Fortaleza, sou apaixonado por tecnologia e pela palavra "engenharia".
 Desenvolvedor Full Stack 
-![Metrics](https://metrics.lecoq.io/leonehollanda21?base=0&plugin_languages=1&plugin_languages_sections=most-used&plugin_languages_details=percentage)
+
+![Streak de Contribuições](https://github-readme-streak-stats.herokuapp.com/?user=leonehollanda21&theme=vue-dark)
 
 ## 🚀 Sobre mim
 
@@ -13,7 +14,31 @@ Desenvolvedor Full Stack
 
 
 ## Ferramentas
-[![My Skills](https://skillicons.dev/icons?i=ts,solidity,spring,sqlite,redis,react,rabbitmq,py,postman,postgres,nodejs,mongodb,maven,java,graphql,git,gcp,flask,fastapi,express,docker,css,aws,angular)](https://skillicons.dev)
+### 🛠️ Tecnologias e Ferramentas
+
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=py,java,ts,solidity" />
+  </a>
+</p>
+
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=spring,fastapi,flask,nodejs,express,react,angular,css" />
+  </a>
+</p>
+
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=postgres,sqlite,mongodb,redis,graphql,rabbitmq" />
+  </a>
+</p>
+
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=docker,aws,gcp,git,maven,postman" />
+  </a>
+</p>
 
 ## 🌱 Estudando atualmente
 
