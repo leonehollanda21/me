@@ -1,13 +1,13 @@
 # Olá, eu sou o Leone 🙏🏼
 
-Estou me formando em engenharia da computação pelo IFCE campus Fortaleza, sou apaixonado por tecnologia e pela palavra "engenharia".
+Sou formado em engenharia da computação pelo IFCE campus Fortaleza, sou apaixonado por tecnologia e pela palavra "engenharia".
 Desenvolvedor Full Stack 
 
 ![Streak de Contribuições](https://github-readme-streak-stats.herokuapp.com/?user=leonehollanda21&theme=vue-dark)
 
 ## 🚀 Sobre mim
 
-- 🔭 Estou me formando em engenharia da computação e quero seguir na área de engenharia de software
+- 🔭 Sou formado em engenharia da computação e quero seguir na área de engenharia de software
 - 📝 Durante a graduação participei de vários projetos para empresas por laboratórios, como LIT, LDS e pelo Polo de inovação
 - 🌐 Tive participações em alguns artigo cientificos pelos laboratórios NASH e LISIA
 - ✍️ Entusiasta pelo web3.
